@@ -4,7 +4,7 @@ A single set of software engineering guidelines for **humans and AI agents alike
 
 ## Read the handbook
 
-- Current version: 0.32.0, in [`docs/v0/`](docs/v0/README.md)
+- Current version: 0.33.0, in [`docs/v0/`](docs/v0/README.md)
 - All versions: [`docs/index.md`](docs/index.md)
 - Release notes: [`docs/CHANGELOG.md`](docs/CHANGELOG.md)
 

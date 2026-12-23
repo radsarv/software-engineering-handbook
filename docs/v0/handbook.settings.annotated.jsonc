@@ -12,7 +12,7 @@
   "extends": "../handbook.settings.json",
 
   // Handbook version the project follows, as MAJOR.MINOR.PATCH.
-  "handbookVersion": "0.32.0",
+  "handbookVersion": "0.33.0",
 
   "project": {
     // greenfield: the handbook's defaults are the project's conventions.

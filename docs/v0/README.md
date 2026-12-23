@@ -1,4 +1,4 @@
-# Software Engineering Handbook — version 0.32.0
+# Software Engineering Handbook — version 0.33.0
 
 This handbook is one set of guidelines for everyone who changes software: engineers, reviewers and AI agents. There is no separate edition for people or for agents. Everyone reads the same rules, applies them the same way and is reviewed against them.
 
@@ -97,7 +97,7 @@ Every rule has the same shape, so it can be scanned quickly:
 
 The handbook uses semantic version numbers, but the site keeps **one folder per major version**:
 
-- This folder, `v0`, holds the 0.x line. Every 0.x release updates it in place; the current release is `0.32.0`.
+- This folder, `v0`, holds the 0.x line. Every 0.x release updates it in place; the current release is `0.33.0`.
 - When `1.0.0` is released, a new `v1` folder starts the 1.x line and `v0` stays available, unchanged, as the last 0.x release. Later major versions follow the same pattern.
 - A project follows a major version through its folder and records the exact release in `handbookVersion` ([settings](settings.md)).
 - Before 1.0.0, rules, IDs and settings may change in any release without backward compatibility. From 1.0.0, rule IDs and settings are stable within a major version.

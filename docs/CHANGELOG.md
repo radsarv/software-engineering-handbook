@@ -4,6 +4,12 @@ Release notes for the handbook. Changes waiting for the next release are listed 
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.33.0 — 2026-12-23
+
+Persian text normalized for storage, search and caches, with implementations in six languages.
+
 ### Backend
 
 - [DATA-06](v0/backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) normalizes Persian text the same way when storing and searching, so Arabic letters, presentation forms, digits and spaces no longer hide matching rows. It covers existing rows, unique-index collisions and fields to leave alone. The review checklist includes it.

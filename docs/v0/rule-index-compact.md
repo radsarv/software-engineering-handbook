@@ -2,7 +2,7 @@
 
 # Compact rule index
 
-Every rule in version 0.32.0 by ID and title only, one line per page: the cheapest start for an agent. Open a page by its link to read a rule; the [rule index](rule-index.md) adds when each rule applies.
+Every rule in version 0.33.0 by ID and title only, one line per page: the cheapest start for an agent. Open a page by its link to read a rule; the [rule index](rule-index.md) adds when each rule applies.
 
 ## Settings
 

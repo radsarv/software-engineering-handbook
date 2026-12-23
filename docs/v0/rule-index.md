@@ -2,7 +2,7 @@
 
 # Rule index
 
-Every rule in version 0.32.0, one line each: its ID, what it says, and when it applies. Read this first, then open a rule by its link only when it applies to the task. A machine-readable copy is in [rule-index.json](rule-index.json); a shorter one-page summary is the [cheatsheet](cheatsheet.md).
+Every rule in version 0.33.0, one line each: its ID, what it says, and when it applies. Read this first, then open a rule by its link only when it applies to the task. A machine-readable copy is in [rule-index.json](rule-index.json); a shorter one-page summary is the [cheatsheet](cheatsheet.md).
 
 ## Settings
 
