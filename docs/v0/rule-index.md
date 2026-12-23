@@ -252,6 +252,7 @@ Every rule in version 0.32.0, one line each: its ID, what it says, and when it a
 - [DATA-03](backend/data-and-persistence.md#data-03--use-whole-day-boundaries-for-date-only-filters) Use whole-day boundaries for date-only filters. *When:* filtering by date
 - [DATA-04](backend/data-and-persistence.md#data-04--one-application-connection-unless-a-split-is-requested) One application connection unless a split is requested. *When:* configuring database connections
 - [DATA-05](backend/data-and-persistence.md#data-05--keep-image-content-out-of-databases) Keep image content out of databases. *When:* storing images or generated documents
+- [DATA-06](backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) Normalize Persian text the same way when storing and searching. *When:* `backend.persianText.normalization` is not `none`, and Persian text is stored, imported, filtered or searched
 
 ### [Database change management](backend/database-changes.md)
 

@@ -44,3 +44,34 @@ Separate read/write databases require an explicit request from the person respon
 Do not store image bytes, BLOBs, Base64 strings or data URIs in application databases, including JSON snapshots, audit or event payloads and persisted responses. Store barcode and QR values as strings (preserving leading zeroes) and render images in memory when building a response or document. Store durable images and documents in file or object storage and keep only references and metadata in the database. For response replay ([REL-03](../shared/retries-and-idempotency.md#rel-03--persist-and-replay-the-outcome)), persist the inputs needed to re-render, not the image.
 
 This does not apply to unrelated binary values such as row versions, hashes or encrypted tokens, and does not authorize deleting existing data during an unrelated task.
+
+## DATA-06 — Normalize Persian text the same way when storing and searching
+
+**Applies when:** `backend.persianText.normalization` is not `none`, and Persian text is stored, imported, filtered or searched · **Enforcement:** test · **Check:** a phrase typed with Arabic letters or Persian digits finds the same rows as its normalized form, including rows stored before the change.
+
+Keyboards, phones, spreadsheets and older systems write the same Persian word with different Unicode characters. They look alike but do not compare as equal, so a search for «علی» misses a row stored with the Arabic «ي». `backend.persianText.normalization` selects the solution:
+
+- `stored-text` normalizes the value before it is saved and the phrase before it is compared.
+- `search-key` saves the value as entered, plus a derived key in its own indexed column. The phrase is turned into a key in the same way and compared with that column. The key is never displayed or returned.
+
+| Characters | Become | `stored-text` | `search-key` |
+| --- | --- | --- | --- |
+| Arabic yeh (U+064A), alef maksura (U+0649) | «ی» (U+06CC) | Yes | Yes |
+| Arabic kaf (U+0643) | «ک» (U+06A9) | Yes | Yes |
+| Other forms of heh (U+06BE, U+06C1, U+06D5) | «ه» (U+0647) | Yes | Yes |
+| Presentation forms of letters (in U+FB50–U+FBFF and U+FE80–U+FEFC) | The ordinary letter | Yes | Yes |
+| Non-breaking spaces (U+00A0, U+202F) | One ordinary space | Yes | Yes |
+| Persian and Arabic-Indic digits | `0–9` | When `backend.persianText.digits` is `western` | Yes |
+| Half-space (U+200C) | An ordinary space | No: it is correct spelling | Yes |
+| Letters with hamza or madda («أ», «آ», «ؤ», «ئ», «ۀ»), teh marbuta («ة») | The plain letter | No | Yes |
+| Vowel marks, kashida (U+0640), invisible direction marks | Removed | No | Yes |
+
+Both also trim the ends; the key joins repeated spaces.
+
+- **Use one shared function** for every path that writes or compares the text: forms, APIs, imports, jobs, filters and duplicate checks. Do not rely on the database collation to treat these characters as equal unless a test on the project's engine proves it.
+- **Convert existing rows too.** Once phrases are normalized, old rows that are not become harder to find. Release the write path first, backfill in batches ([DBC-04](database-changes.md#dbc-04--separate-data-migrations-and-run-them-in-safe-batches)), then switch the search. Repeat the backfill when the mapping changes.
+- **Look for collisions first.** Values that used to differ can become equal and break a unique index. Report them for a decision; do not merge or delete rows automatically.
+- **Choose the fields.** Apply it to Persian names, titles, addresses and descriptions. Never apply it to passwords, tokens, signed or hashed content, or payloads kept as evidence. Leave Arabic, Urdu and Kurdish text alone in `stored-text`: there these letters are correct.
+- **Handle empty input.** A null value stays null, and a phrase that is empty after normalization counts as no phrase.
+
+Write the characters as code points in code, because many of them look the same or are invisible in an editor. Test each row of the table, null and empty input, and that normalizing twice gives the same result as once.

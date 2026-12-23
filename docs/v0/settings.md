@@ -102,6 +102,8 @@ The project always wins: a user-level file never overrides what a repository dec
 | `backend.logging.sinks` | List of `console`, `file`, `database`, `syslog`, `opentelemetry`, `elasticsearch`, `loki`, `seq`, `splunk`, `datadog`, `cloud` | `["console"]` | [LOG-05](backend/logging.md#log-05--choose-sinks-for-the-environment-and-keep-them-from-hurting-the-application) |
 | `backend.jobs.statistics` | `logs`, `database` | `logs` | [JOB-09](backend/background-jobs.md#job-09--keep-job-run-statistics-where-the-settings-say) |
 | `backend.jobs.statisticsRetentionDays` | Whole number of days | `30` | [JOB-09](backend/background-jobs.md#job-09--keep-job-run-statistics-where-the-settings-say) |
+| `backend.persianText.normalization` | `none`, `stored-text`, `search-key` | `none` | [DATA-06](backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) |
+| `backend.persianText.digits` | `western`, `keep` | `western` | [DATA-06](backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) |
 | `stackNotes` | List of stack note names, such as `dotnet` | `[]` | [Stack notes](stacks/README.md) |
 | `testing.shape.backend` | `pyramid`, `trophy` | `pyramid` | [TEST-02](testing/core.md#test-02--choose-and-record-a-test-shape-for-each-part) |
 | `testing.shape.frontend` | `pyramid`, `trophy` | `trophy` | [TEST-02](testing/core.md#test-02--choose-and-record-a-test-shape-for-each-part) |
@@ -191,6 +193,19 @@ For HTML prototypes, `location` decides the repository: the frontend repository 
 ### Log sinks
 
 `backend.logging.sinks` lists every place logs are written in production; other environments may use fewer. Combine a local sink (`console` or `file`) with one central platform for systems with more than one instance. The trade-offs of each sink are in [LOG-05](backend/logging.md#log-05--choose-sinks-for-the-environment-and-keep-them-from-hurting-the-application).
+
+### Persian text
+
+`backend.persianText.normalization` fixes searches that miss rows because the same Persian word was typed with different characters, such as Arabic «ي» and «ك» ([DATA-06](backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching)).
+
+| | `none` (default) | `stored-text` | `search-key` |
+| --- | --- | --- | --- |
+| Saved text | As entered | Normalized | As entered, plus a normalized key column |
+| Search finds | Exact characters only | Letter and digit variants | Also variants in half-spaces, hamza and vowel marks |
+| Good for | Projects without Persian text | Simple setup; clean data for every reader, report and export | Free-text search, or text that must stay as entered |
+| Cost | Persian searches miss rows | The original characters are lost; a half-space and a space still differ | An extra column and index for each searched field |
+
+`backend.persianText.digits` applies to `stored-text` only: `western` turns Persian and Arabic-Indic digits into `0–9` in saved text and phrases; `keep` leaves digits as entered, so `۱۲` and `12` do not match. A search key always uses `0–9`.
 
 ### Estimation unit
 

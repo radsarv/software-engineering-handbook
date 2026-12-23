@@ -1806,6 +1806,17 @@
       "selectedBy": ""
     },
     {
+      "id": "DATA-06",
+      "title": "Normalize Persian text the same way when storing and searching",
+      "part": "backend",
+      "page": "backend/data-and-persistence.md",
+      "anchor": "data-06--normalize-persian-text-the-same-way-when-storing-and-searching",
+      "appliesWhen": "`backend.persianText.normalization` is not `none`, and Persian text is stored, imported, filtered or searched",
+      "enforcement": "test",
+      "check": "a phrase typed with Arabic letters or Persian digits finds the same rows as its normalized form, including rows stored before the change.",
+      "selectedBy": ""
+    },
+    {
       "id": "DBC-01",
       "title": "Change the schema only through versioned migrations",
       "part": "backend",

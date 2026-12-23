@@ -104,6 +104,9 @@
     },
     "logging": {
       "sinks": ["console", "file"]
+    },
+    "persianText": {
+      "normalization": "search-key"
     }
   },
   "stackNotes": [],

@@ -233,6 +233,7 @@ One page to keep at hand. Open a rule by its ID when it applies; the [rule index
 - [DATA-03](backend/data-and-persistence.md#data-03--use-whole-day-boundaries-for-date-only-filters) Use whole-day boundaries for date-only filters
 - [DATA-04](backend/data-and-persistence.md#data-04--one-application-connection-unless-a-split-is-requested) One application connection unless a split is requested
 - [DATA-05](backend/data-and-persistence.md#data-05--keep-image-content-out-of-databases) Keep image content out of databases
+- [DATA-06](backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) Normalize Persian text the same way when storing and searching
 - [DBC-01](backend/database-changes.md#dbc-01--change-the-schema-only-through-versioned-migrations) Change the schema only through versioned migrations
 - [DBC-02](backend/database-changes.md#dbc-02--never-edit-a-migration-that-has-been-applied) Never edit a migration that has been applied
 - [DBC-03](backend/database-changes.md#dbc-03--keep-every-change-compatible-with-the-running-version-expand-then-contract) Keep every change compatible with the running version (expand, then contract)
@@ -484,6 +485,8 @@ One page to keep at hand. Open a rule by its ID when it applies; the [rule index
 | `backend.logging.sinks` | `["console"]` |
 | `backend.jobs.statistics` | `logs` |
 | `backend.jobs.statisticsRetentionDays` | `30` |
+| `backend.persianText.normalization` | `none` |
+| `backend.persianText.digits` | `western` |
 | `stackNotes` | `[]` |
 | `testing.shape.backend` | `pyramid` |
 | `testing.shape.frontend` | `trophy` |

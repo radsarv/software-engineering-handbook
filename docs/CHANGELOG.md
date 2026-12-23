@@ -4,8 +4,14 @@ Release notes for the handbook. Changes waiting for the next release are listed 
 
 ## Unreleased
 
+### Backend
+
+- [DATA-06](v0/backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) normalizes Persian text the same way when storing and searching, so Arabic letters, presentation forms, digits and spaces no longer hide matching rows. It covers existing rows, unique-index collisions and fields to leave alone. The review checklist includes it.
+
 ### Settings
 
+- `backend.persianText.normalization` (`none` by default, `stored-text` or `search-key`) sets whether saved text is normalized or a separate search key is kept.
+- `backend.persianText.digits` (`western` by default, or `keep`) sets whether `stored-text` converts Persian and Arabic-Indic digits.
 - An [annotated settings example](v0/handbook.settings.annotated.jsonc) lists every setting with its options and default in a comment above it. `tools/handbook.py check` validates it against the schema and fails when a setting is missing from it.
 
 ## 0.32.0 — 2026-12-14

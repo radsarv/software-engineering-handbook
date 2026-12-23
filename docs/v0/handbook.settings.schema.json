@@ -611,6 +611,23 @@
               "default": ["console"]
             }
           }
+        },
+        "persianText": {
+          "description": "How Persian text is normalized for storage and search (DATA-06).",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "normalization": {
+              "description": "none: no normalization. stored-text: normalize values before saving and phrases before comparing. search-key: save values as entered and search a separate normalized key.",
+              "enum": ["none", "stored-text", "search-key"],
+              "default": "none"
+            },
+            "digits": {
+              "description": "Persian and Arabic-Indic digits when normalization is stored-text. western: convert to 0-9. keep: leave as entered. A search key always uses 0-9.",
+              "enum": ["western", "keep"],
+              "default": "western"
+            }
+          }
         }
       }
     },

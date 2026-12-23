@@ -217,6 +217,15 @@
       // LOG-05. Where logs are written. Any of: console, file, database, syslog, opentelemetry,
       // elasticsearch, loki, seq, splunk, datadog, cloud. Default: ["console"].
       "sinks": ["console"]
+    },
+    // DATA-06. Persian text typed with different characters, such as Arabic yeh and kaf.
+    "persianText": {
+      // none: no normalization. stored-text: normalize values before saving and phrases before comparing.
+      // search-key: save values as entered and search a separate normalized key. Default: none.
+      "normalization": "none",
+      // Persian and Arabic-Indic digits, used only when normalization is stored-text.
+      // western: convert to 0-9. keep: leave as entered. Default: western.
+      "digits": "western"
     }
   },
 
