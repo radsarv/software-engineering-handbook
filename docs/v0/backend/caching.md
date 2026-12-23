@@ -49,3 +49,25 @@ When a popular entry expires, many requests may hit the source at once (a stampe
 **Applies when:** the system uses any cache · **Enforcement:** test + tool · **Check:** tests pass with the cache disabled or empty; hit rate, latency, size and evictions are monitored.
 
 A cache is never the only copy of data, and the system keeps working, more slowly, when the cache is empty, cold after a deployment, or unavailable; a cache failure is logged, not shown to users. Run the tests with the cache on and off, and test expiry and invalidation. Monitor hit rate, latency, size and evictions, and alert on sudden changes: a falling hit rate often means a key bug.
+
+## CACHE-08 — Normalize Persian text in the cache and in cache lookups
+
+**Applies when:** `backend.persianText.normalization` is not `none`, and Persian text is written to a cache, used in a cache key or searched in a cache · **Enforcement:** test · **Check:** a value written straight to the cache is found by a phrase typed with Arabic letters or Persian digits, and both spellings use the same entry.
+
+A cache compares text byte by byte, so it misses the same Persian variants a database does. Apply the function of [DATA-06](data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) in the code that writes to and reads from the cache. Do not assume the value was already normalized: text from an API, a file or a message may reach the cache without passing through the database.
+
+| | `stored-text` | `search-key` |
+| --- | --- | --- |
+| Cached value | The normalized text | The text as entered, with its search key in a separate field |
+| Text in a cache key | The normalized phrase | The search key of the phrase |
+| Searching cached entries | Compare the normalized phrase with the text | Compare the key of the phrase with the key field |
+
+- **Find one entry by text.** Build the cache key from the normalized text, together with the scope and version of [CACHE-03](#cache-03--give-every-entry-a-scoped-versioned-key-and-an-expiry). Different values can share one search key, so such an entry holds a list of matches, not a single one.
+- **Search inside a small set.** Load the whole set, such as a list of cities, into one entry with the keys already computed, and filter it in memory. Normalize the phrase once per search, not once per item.
+- **Search inside a large set.** Use the cache server's own search index on the normalized field, if it has one, or search the database. Do not scan all keys of a shared cache server.
+- **Know whether the set is complete.** A cache that holds only some rows cannot prove that nothing matches. On a miss, search the source.
+- **Evict by the old and the new text.** When a name changes, the entries found by its previous text are stale too ([CACHE-04](#cache-04--invalidate-on-change-as-part-of-the-write)).
+- **Change the key version** when the mapping, `backend.persianText.normalization` or `backend.persianText.digits` changes, and after the backfill of existing rows, so entries written the old way are no longer read.
+- **Keep personal data out of keys.** Keys appear in logs and monitoring tools. When the text is a person's name or address, use a keyed hash of the normalized text for exact lookups ([CACHE-05](#cache-05--never-cache-what-must-not-leak)).
+
+Data written directly to the cache still needs a source it can be rebuilt from ([CACHE-07](#cache-07--work-without-the-cache-and-watch-it)).

@@ -1,0 +1,159 @@
+{
+  "rule": "DATA-06",
+  "cases": [
+    {
+      "name": "Persian text is unchanged",
+      "input": "\u0639\u0644\u06cc",
+      "storedWestern": "\u0639\u0644\u06cc",
+      "storedKeep": "\u0639\u0644\u06cc",
+      "searchKey": "\u0639\u0644\u06cc"
+    },
+    {
+      "name": "Arabic yeh",
+      "input": "\u0639\u0644\u064a",
+      "storedWestern": "\u0639\u0644\u06cc",
+      "storedKeep": "\u0639\u0644\u06cc",
+      "searchKey": "\u0639\u0644\u06cc"
+    },
+    {
+      "name": "alef maksura",
+      "input": "\u0639\u0644\u0649",
+      "storedWestern": "\u0639\u0644\u06cc",
+      "storedKeep": "\u0639\u0644\u06cc",
+      "searchKey": "\u0639\u0644\u06cc"
+    },
+    {
+      "name": "Arabic kaf",
+      "input": "\u0643\u062a\u0627\u0628",
+      "storedWestern": "\u06a9\u062a\u0627\u0628",
+      "storedKeep": "\u06a9\u062a\u0627\u0628",
+      "searchKey": "\u06a9\u062a\u0627\u0628"
+    },
+    {
+      "name": "presentation forms of kaf",
+      "input": "\ufb8e\ufb8f\ufb90\ufb91\ufed9",
+      "storedWestern": "\u06a9\u06a9\u06a9\u06a9\u06a9",
+      "storedKeep": "\u06a9\u06a9\u06a9\u06a9\u06a9",
+      "searchKey": "\u06a9\u06a9\u06a9\u06a9\u06a9"
+    },
+    {
+      "name": "presentation forms of yeh",
+      "input": "\ufbfc\ufbfe\ufef1",
+      "storedWestern": "\u06cc\u06cc\u06cc",
+      "storedKeep": "\u06cc\u06cc\u06cc",
+      "searchKey": "\u06cc\u06cc\u06cc"
+    },
+    {
+      "name": "lam-alef ligature becomes two letters",
+      "input": "\ufefb",
+      "storedWestern": "\u0644\u0627",
+      "storedKeep": "\u0644\u0627",
+      "searchKey": "\u0644\u0627"
+    },
+    {
+      "name": "other forms of heh",
+      "input": "\u06be\u06c1\u06d5\ufbaa",
+      "storedWestern": "\u0647\u0647\u0647\u0647",
+      "storedKeep": "\u0647\u0647\u0647\u0647",
+      "searchKey": "\u0647\u0647\u0647\u0647"
+    },
+    {
+      "name": "Persian digits",
+      "input": "\u06f0\u06f1\u06f9",
+      "storedWestern": "019",
+      "storedKeep": "\u06f0\u06f1\u06f9",
+      "searchKey": "019"
+    },
+    {
+      "name": "Arabic-Indic digits",
+      "input": "\u0660\u0661\u0669",
+      "storedWestern": "019",
+      "storedKeep": "\u0660\u0661\u0669",
+      "searchKey": "019"
+    },
+    {
+      "name": "half-space",
+      "input": "\u0645\u06cc\u200c\u0634\u0648\u062f",
+      "storedWestern": "\u0645\u06cc\u200c\u0634\u0648\u062f",
+      "storedKeep": "\u0645\u06cc\u200c\u0634\u0648\u062f",
+      "searchKey": "\u0645\u06cc \u0634\u0648\u062f"
+    },
+    {
+      "name": "non-breaking spaces",
+      "input": "a\u00a0b\u202fc",
+      "storedWestern": "a b c",
+      "storedKeep": "a b c",
+      "searchKey": "a b c"
+    },
+    {
+      "name": "spaces at the ends and repeated",
+      "input": "\u00a0 a \t b\n",
+      "storedWestern": "a \t b",
+      "storedKeep": "a \t b",
+      "searchKey": "a b"
+    },
+    {
+      "name": "hamza and madda",
+      "input": "\u0622\u0623\u0625\u0671\u0624\u0626",
+      "storedWestern": "\u0622\u0623\u0625\u0671\u0624\u0626",
+      "storedKeep": "\u0622\u0623\u0625\u0671\u0624\u0626",
+      "searchKey": "\u0627\u0627\u0627\u0627\u0648\u06cc"
+    },
+    {
+      "name": "teh marbuta and heh with yeh above",
+      "input": "\u0629\u06c0",
+      "storedWestern": "\u0629\u06c0",
+      "storedKeep": "\u0629\u06c0",
+      "searchKey": "\u0647\u0647"
+    },
+    {
+      "name": "combining hamza above heh",
+      "input": "\u0647\u0654",
+      "storedWestern": "\u0647\u0654",
+      "storedKeep": "\u0647\u0654",
+      "searchKey": "\u0647"
+    },
+    {
+      "name": "yeh with combining hamza is composed",
+      "input": "\u064a\u0654",
+      "storedWestern": "\u0626",
+      "storedKeep": "\u0626",
+      "searchKey": "\u06cc"
+    },
+    {
+      "name": "kashida and vowel marks",
+      "input": "\u0645\u0640\u064f\u062f\u0651",
+      "storedWestern": "\u0645\u0640\u064f\u062f\u0651",
+      "storedKeep": "\u0645\u0640\u064f\u062f\u0651",
+      "searchKey": "\u0645\u062f"
+    },
+    {
+      "name": "direction marks",
+      "input": "\u200fa\u202bb\u202c",
+      "storedWestern": "\u200fa\u202bb\u202c",
+      "storedKeep": "\u200fa\u202bb\u202c",
+      "searchKey": "ab"
+    },
+    {
+      "name": "other compatibility characters are kept",
+      "input": "m\u00b2 \u00bd",
+      "storedWestern": "m\u00b2 \u00bd",
+      "storedKeep": "m\u00b2 \u00bd",
+      "searchKey": "m\u00b2 \u00bd"
+    },
+    {
+      "name": "empty",
+      "input": "",
+      "storedWestern": "",
+      "storedKeep": "",
+      "searchKey": ""
+    },
+    {
+      "name": "only spaces and ignored characters",
+      "input": " \u200c\u0640 ",
+      "storedWestern": "\u200c\u0640",
+      "storedKeep": "\u200c\u0640",
+      "searchKey": ""
+    }
+  ]
+}

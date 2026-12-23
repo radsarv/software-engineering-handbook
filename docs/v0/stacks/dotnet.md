@@ -12,11 +12,12 @@ How to satisfy handbook rules with .NET, ASP.NET Core and Entity Framework Core 
 | [REL-04](../shared/retries-and-idempotency.md#rel-04--keep-accepted-work-alive-when-the-request-ends) | `HttpContext.RequestAborted` is the request's cancellation token. Run accepted work in a hosted service or queue and resolve its dependencies in a new scope (`IServiceScopeFactory`); do not capture `HttpContext` or a request-scoped `DbContext`. |
 | [DATA-01](../backend/data-and-persistence.md#data-01--allocate-ids-through-the-data-access-layer) | Query the next ID with the typed `DbSet` and nullable `MaxAsync`, not raw SQL. When retries on failure are enabled, run the whole unit of work in `Database.CreateExecutionStrategy().ExecuteAsync(...)`. |
 | [DATA-06](../backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) | Use one static class such as [`PersianText`](#persian-text-normalization). Call it on the phrase before building the query, not on the column inside a LINQ expression, which cannot be translated to SQL or cannot use the index. |
+| [CACHE-08](../backend/caching.md#cache-08--normalize-persian-text-in-the-cache-and-in-cache-lookups) | Build the keys for `IMemoryCache` and `IDistributedCache` in one helper that calls `PersianText`. |
 | [TEST-26](../testing/database.md#test-26--database-tests-two-independent-default-off-modes) | Keep connection strings under `ConnectionStrings` (for example `ConnectionStrings:TestWriteConnection`). For SQL Server, disposable tests may use named LocalDB databases (`Server=(localdb)\MSSQLLocalDB;Database=<unique name>`), which run only on Windows; fail clearly when LocalDB is unavailable. Schema validation must not call `Migrate`, `EnsureCreated`, `EnsureDeleted` or `SaveChanges`. |
 
 ## Persian text normalization
 
-An implementation of [DATA-06](../backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching). Use `Normalize` for `stored-text`, passing `westernDigits: false` when `backend.persianText.digits` is `keep`, and `SearchKey` for `search-key`.
+An implementation of [DATA-06](../backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching). Use `Normalize` for `stored-text`, passing `westernDigits: false` when `backend.persianText.digits` is `keep`, and `SearchKey` for `search-key`. It must pass the [shared test cases](../backend/persian-text-cases.json).
 
 ```csharp
 using System.Text;

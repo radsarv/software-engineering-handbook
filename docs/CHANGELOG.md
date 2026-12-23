@@ -7,7 +7,8 @@ Release notes for the handbook. Changes waiting for the next release are listed 
 ### Backend
 
 - [DATA-06](v0/backend/data-and-persistence.md#data-06--normalize-persian-text-the-same-way-when-storing-and-searching) normalizes Persian text the same way when storing and searching, so Arabic letters, presentation forms, digits and spaces no longer hide matching rows. It covers existing rows, unique-index collisions and fields to leave alone. The review checklist includes it.
-- The [.NET stack note](v0/stacks/dotnet.md#persian-text-normalization) has an implementation.
+- [CACHE-08](v0/backend/caching.md#cache-08--normalize-persian-text-in-the-cache-and-in-cache-lookups) applies the same normalization to text written directly to a cache, to cache keys and to searches inside cached data.
+- [Stack notes](v0/stacks/README.md) for Java, Node.js, Python, Go and PHP are new. They and the .NET note have implementations that give the same results, with [shared test cases](v0/backend/persian-text-cases.json) for any other language.
 
 ### Settings
 

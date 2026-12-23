@@ -228,6 +228,7 @@ One page to keep at hand. Open a rule by its ID when it applies; the [rule index
 - [CACHE-05](backend/caching.md#cache-05--never-cache-what-must-not-leak) Never cache what must not leak
 - [CACHE-06](backend/caching.md#cache-06--protect-the-source-when-the-cache-misses) Protect the source when the cache misses
 - [CACHE-07](backend/caching.md#cache-07--work-without-the-cache-and-watch-it) Work without the cache, and watch it
+- [CACHE-08](backend/caching.md#cache-08--normalize-persian-text-in-the-cache-and-in-cache-lookups) Normalize Persian text in the cache and in cache lookups
 - [DATA-01](backend/data-and-persistence.md#data-01--allocate-ids-through-the-data-access-layer) Allocate IDs through the data-access layer
 - [DATA-02](backend/data-and-persistence.md#data-02--record-modification-metadata-on-creation-and-list-recent-changes-first) Record modification metadata on creation and list recent changes first
 - [DATA-03](backend/data-and-persistence.md#data-03--use-whole-day-boundaries-for-date-only-filters) Use whole-day boundaries for date-only filters

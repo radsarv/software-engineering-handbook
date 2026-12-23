@@ -6,16 +6,16 @@ How much text an agent reads for version 0.32.0, estimated at about four charact
 
 | What | Estimated tokens |
 | --- | --- |
-| [Cheatsheet](cheatsheet.md) | 13,998 |
-| [Compact rule index](rule-index-compact.md) | 5,578 |
-| [Rule index](rule-index.md) | 17,072 |
+| [Cheatsheet](cheatsheet.md) | 14,038 |
+| [Compact rule index](rule-index-compact.md) | 5,595 |
+| [Rule index](rule-index.md) | 17,147 |
 | A task card | about 405 |
 
 The recommended start is the compact rule index plus the task's card; rules are then opened one by one. Reading every page a project's settings select costs much more:
 
 | Project profile | Pages | Estimated tokens for all selected pages |
 | --- | --- | --- |
-| Backend monolith | 36 | 60,751 |
-| Frontend single application | 33 | 54,283 |
-| Backend and frontend, modular monolith | 43 | 68,151 |
-| Microservices with events and sagas | 38 | 63,341 |
+| Backend monolith | 36 | 61,699 |
+| Frontend single application | 33 | 54,406 |
+| Backend and frontend, modular monolith | 43 | 69,099 |
+| Microservices with events and sagas | 38 | 64,289 |

@@ -68,10 +68,12 @@ Keyboards, phones, spreadsheets and older systems write the same Persian word wi
 
 Both also trim the ends; the key joins repeated spaces.
 
-- **Use one shared function** for every path that writes or compares the text: forms, APIs, imports, jobs, filters and duplicate checks. Do not rely on the database collation to treat these characters as equal unless a test on the project's engine proves it.
+- **Give the same result in every language.** Services, jobs and scripts that share the data must agree on every character. Use the implementation in the [stack note](../stacks/README.md) of each language, or write one from the table, and run the [shared test cases](persian-text-cases.json) against it in the pipeline.
+- **Cover the cache as well.** Text written to a cache and searched there follows [CACHE-08](caching.md#cache-08--normalize-persian-text-in-the-cache-and-in-cache-lookups).
+- **Use one shared function** in each codebase for every path that writes or compares the text: forms, APIs, imports, jobs, filters and duplicate checks. Do not rely on the database collation to treat these characters as equal unless a test on the project's engine proves it.
 - **Convert existing rows too.** Once phrases are normalized, old rows that are not become harder to find. Release the write path first, backfill in batches ([DBC-04](database-changes.md#dbc-04--separate-data-migrations-and-run-them-in-safe-batches)), then switch the search. Repeat the backfill when the mapping changes.
 - **Look for collisions first.** Values that used to differ can become equal and break a unique index. Report them for a decision; do not merge or delete rows automatically.
 - **Choose the fields.** Apply it to Persian names, titles, addresses and descriptions. Never apply it to passwords, tokens, signed or hashed content, or payloads kept as evidence. Leave Arabic, Urdu and Kurdish text alone in `stored-text`: there these letters are correct.
 - **Handle empty input.** A null value stays null, and a phrase that is empty after normalization counts as no phrase.
 
-Write the characters as code points in code, because many of them look the same or are invisible in an editor. Test each row of the table, null and empty input, and that normalizing twice gives the same result as once.
+Write the characters as code points in code, because many of them look the same or are invisible in an editor. Besides the shared cases, test null input and that normalizing twice gives the same result as once.

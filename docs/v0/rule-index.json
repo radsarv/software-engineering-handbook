@@ -1751,6 +1751,17 @@
       "selectedBy": ""
     },
     {
+      "id": "CACHE-08",
+      "title": "Normalize Persian text in the cache and in cache lookups",
+      "part": "backend",
+      "page": "backend/caching.md",
+      "anchor": "cache-08--normalize-persian-text-in-the-cache-and-in-cache-lookups",
+      "appliesWhen": "`backend.persianText.normalization` is not `none`, and Persian text is written to a cache, used in a cache key or searched in a cache",
+      "enforcement": "test",
+      "check": "a value written straight to the cache is found by a phrase typed with Arabic letters or Persian digits, and both spellings use the same entry.",
+      "selectedBy": ""
+    },
+    {
       "id": "DATA-01",
       "title": "Allocate IDs through the data-access layer",
       "part": "backend",

@@ -244,6 +244,7 @@ Every rule in version 0.32.0, one line each: its ID, what it says, and when it a
 - [CACHE-05](backend/caching.md#cache-05--never-cache-what-must-not-leak) Never cache what must not leak. *When:* caching any response or object
 - [CACHE-06](backend/caching.md#cache-06--protect-the-source-when-the-cache-misses) Protect the source when the cache misses. *When:* a popular entry expires, or many requests ask for missing data
 - [CACHE-07](backend/caching.md#cache-07--work-without-the-cache-and-watch-it) Work without the cache, and watch it. *When:* the system uses any cache
+- [CACHE-08](backend/caching.md#cache-08--normalize-persian-text-in-the-cache-and-in-cache-lookups) Normalize Persian text in the cache and in cache lookups. *When:* `backend.persianText.normalization` is not `none`, and Persian text is written to a cache, used in a cache key or searched in a cache
 
 ### [Data and persistence](backend/data-and-persistence.md)
 

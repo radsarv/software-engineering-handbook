@@ -613,7 +613,7 @@
           }
         },
         "persianText": {
-          "description": "How Persian text is normalized for storage and search (DATA-06).",
+          "description": "How Persian text is normalized for storage and search, in the database (DATA-06) and in caches (CACHE-08).",
           "type": "object",
           "additionalProperties": false,
           "properties": {
