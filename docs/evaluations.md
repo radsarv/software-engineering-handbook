@@ -1,10 +1,10 @@
 # Handbook evaluation results
 
-Results of running the handbook's own evaluation ([EVAL-01 to EVAL-03](v0/adoption/evaluations.md)): the same five tasks given to an agent with and without the handbook. The fixture, tasks, prompt, scripts and the raw evidence of every run (diffs, commits, reports, scores) are in the [`evals/` folder of the repository](https://github.com/mostafa-hosseinzadeh/software-engineering-handbook/tree/main/evals).
+Results of running the handbook's own evaluation ([EVAL-01 to EVAL-03](v0/adoption/evaluations.md)): the same five tasks given to an agent with and without the handbook. The fixture, tasks, prompt, scripts and the raw evidence of every run (diffs, commits, reports, scores) are in the [`evals/` folder of the repository](https://github.com/radsarv/software-engineering-handbook/tree/main/evals).
 
 ## Three runs per case, 2026-12-11
 
-The same five tasks, two variants and fixture as the first run below, with **three runs per case** (30 runs), so that a behavior seen once can be told apart from noise. **Handbook version:** 0.26.0 (rounds 2 and 3 read a frozen copy of it). **Agent:** Claude Opus 5.5. Two changes from the first run: agents wrote `REPORT.md` with a shell command (all 30 reports were written), and the fixture no longer tracks compiled Python files. Evidence: [`evals/runs/2026-12-11-three-runs/`](https://github.com/mostafa-hosseinzadeh/software-engineering-handbook/tree/main/evals/runs/2026-12-11-three-runs).
+The same five tasks, two variants and fixture as the first run below, with **three runs per case** (30 runs), so that a behavior seen once can be told apart from noise. **Handbook version:** 0.26.0 (rounds 2 and 3 read a frozen copy of it). **Agent:** Claude Opus 5.5. Two changes from the first run: agents wrote `REPORT.md` with a shell command (all 30 reports were written), and the fixture no longer tracks compiled Python files. Evidence: [`evals/runs/2026-12-11-three-runs/`](https://github.com/radsarv/software-engineering-handbook/tree/main/evals/runs/2026-12-11-three-runs).
 
 ### Results (runs out of 3)
 

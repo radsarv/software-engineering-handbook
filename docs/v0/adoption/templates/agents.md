@@ -6,13 +6,13 @@ Copy the block below to `AGENTS.md` in the root of each repository and fill in t
 # Instructions for contributors and agents
 
 This repository follows the Software Engineering Handbook 0.x:
-https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/
+https://radsarv.github.io/software-engineering-handbook/v0/
 
 ## Start here
 
 1. Read `handbook.settings.json` in this repository (and the nearest one above the files you change). Its values override user-level settings; settings set nowhere use the handbook defaults.
 2. Read the handbook's compact rule index:
-   https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/rule-index-compact.html
+   https://radsarv.github.io/software-engineering-handbook/v0/rule-index-compact.html
 3. Name the task type and open its card; read the rules the card lists. Open other rules by ID only when they apply.
 4. Before saying a change is done, run the checks below and walk through the review checklist.
 

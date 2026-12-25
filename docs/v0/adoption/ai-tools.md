@@ -17,13 +17,13 @@ Paste this into the tool, in the repository you want to set up. Review what it p
 
 ```text
 I want you to follow the Software Engineering Handbook in my work:
-https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/
+https://radsarv.github.io/software-engineering-handbook/v0/
 Read these pages first:
-- User-level setup: https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/adoption/user-level-setup.html
-- AGENTS.md template: https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/adoption/templates/agents.html
-- Project settings: https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/settings.html
-- Working with agents: https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/agents/
-- Agent skills: https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/adoption/skills.html
+- User-level setup: https://radsarv.github.io/software-engineering-handbook/v0/adoption/user-level-setup.html
+- AGENTS.md template: https://radsarv.github.io/software-engineering-handbook/v0/adoption/templates/agents.html
+- Project settings: https://radsarv.github.io/software-engineering-handbook/v0/settings.html
+- Working with agents: https://radsarv.github.io/software-engineering-handbook/v0/agents/
+- Agent skills: https://radsarv.github.io/software-engineering-handbook/v0/adoption/skills.html
 
 Then, based on your own current documentation and features, tell me:
 

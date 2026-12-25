@@ -5,7 +5,7 @@
 // Reference: settings.md. Schema: handbook.settings.schema.json.
 {
   // Lets editors validate the file as you type.
-  "$schema": "https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
+  "$schema": "https://radsarv.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
 
   // Optional (SET-02). Path relative to this file, or an https URL, of a shared settings file to build on.
   // Objects merge; lists and single values replace. Omit when there is no shared file.
