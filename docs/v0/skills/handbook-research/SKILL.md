@@ -11,7 +11,7 @@ Knowledge task: answer a question from external sources, including best practice
 
 - **Typical request:** "What are current best practices for rotating API keys?"
 - **Requirement:** The question, the scope and a time box.
-- **Read:** [WORK-05](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [WORK-06](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/#work-06--time-box-open-ended-work), [GEN-07](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-07--report-honestly).
+- **Read:** [WORK-05](https://radsarv.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [WORK-06](https://radsarv.github.io/software-engineering-handbook/v0/work/#work-06--time-box-open-ended-work), [GEN-07](https://radsarv.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-07--report-honestly).
 - **May change:** nothing.
 - **Before starting:** the question, how the answer will be used, and a time box.
 - **Deliver:** the answer first, then the supporting findings, each with its source and date. Prefer primary sources (standards, official documentation, papers) over summaries; label vendor material as such. Note where sources disagree and which advice applies to this project's context.

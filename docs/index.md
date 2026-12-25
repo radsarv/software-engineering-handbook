@@ -51,7 +51,7 @@ This handbook writes those rules down so that they are:
 
 ```text
 Follow the Software Engineering Handbook 0.x with the settings in handbook.settings.json:
-https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/
+https://radsarv.github.io/software-engineering-handbook/v0/
 ```
 
 ## Versions
@@ -66,4 +66,4 @@ The [changelog](CHANGELOG.md) lists the release notes for every version, and the
 
 ## Contributing
 
-The handbook's source is on [GitHub](https://github.com/mostafa-hosseinzadeh/software-engineering-handbook) under the MIT license. Suggestions and corrections are welcome as issues or pull requests.
+The handbook's source is on [GitHub](https://github.com/radsarv/software-engineering-handbook) under the MIT license. Suggestions and corrections are welcome as issues or pull requests.

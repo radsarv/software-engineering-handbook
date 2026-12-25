@@ -23,7 +23,7 @@ Create the file at the path for your system ([SET-04](../settings.md#set-04--kee
 
 ```json
 {
-  "$schema": "https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
+  "$schema": "https://radsarv.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
   "agents": {
     "challenge": "significant",
     "autonomy": "implement",
@@ -41,7 +41,7 @@ Put this text in the user-level instruction file of every tool you use. To find 
 
 ```text
 Follow the Software Engineering Handbook 0.x in every project:
-https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/
+https://radsarv.github.io/software-engineering-handbook/v0/
 
 Settings, from general to specific; each later file overrides the earlier one:
 1. Handbook defaults.
@@ -50,7 +50,7 @@ Settings, from general to specific; each later file overrides the earlier one:
 4. The nearest handbook.settings.json above the files being changed.
 
 Start each task with the compact rule index:
-https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/rule-index-compact.html
+https://radsarv.github.io/software-engineering-handbook/v0/rule-index-compact.html
 Name the task type, open its task card, and open full rules by ID only when they apply.
 Project instructions (AGENTS.md and the project's settings) override these user-level instructions.
 ```

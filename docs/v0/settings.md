@@ -297,7 +297,7 @@ A project with separate backend, frontend and documentation repositories, long R
 
 ```json
 {
-  "$schema": "https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
+  "$schema": "https://radsarv.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
   "handbookVersion": "0.33.0",
   "api": {
     "urlStyle": "long",

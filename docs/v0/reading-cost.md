@@ -15,7 +15,7 @@ The recommended start is the compact rule index plus the task's card; rules are 
 
 | Project profile | Pages | Estimated tokens for all selected pages |
 | --- | --- | --- |
-| Backend monolith | 36 | 61,699 |
-| Frontend single application | 33 | 54,406 |
-| Backend and frontend, modular monolith | 43 | 69,099 |
-| Microservices with events and sagas | 38 | 64,289 |
+| Backend monolith | 36 | 61,696 |
+| Frontend single application | 33 | 54,403 |
+| Backend and frontend, modular monolith | 43 | 69,096 |
+| Microservices with events and sagas | 38 | 64,286 |
