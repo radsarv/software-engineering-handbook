@@ -7,12 +7,12 @@ description: "Use for any software engineering task in a repository that has a h
 
 # Software Engineering Handbook 0.33.0
 
-Follow the Software Engineering Handbook in every task: https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/
+Follow the Software Engineering Handbook in every task: https://radsarv.github.io/software-engineering-handbook/v0/
 
 1. Read the settings from general to specific: handbook defaults, your user-level `handbook.settings.json` if there is one, then the repository's `handbook.settings.json` and the nearest one above the files you change. The project's values win.
-2. Read the [compact rule index](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/rule-index-compact.html) to find rules by ID; open a rule only when it applies. The [rule index](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/rule-index.html) adds when each rule applies.
-3. Name the task type and use its handbook skill, or its [card](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/).
-4. Respect the `agents` settings: raise concerns before implementing, act only within `agents.autonomy`, get approval for `agents.approvalRequiredFor`, and stop at `agents.checkpoints`. When `agents.models` is set, size the task and each plan step (S, M, L, XL) and use the model and effort mapped to the size ([working with agents](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/agents/)).
-5. Before saying done, run the checks, walk through the [review checklist](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/shared/change-workflow.html#review-checklist), and end with the handoff report: done, verified, not done, risks, decisions needed, and usage when `agents.accounting.record` is not `none` (also in the pull request's description when `agents.accounting.pullRequest` is true).
+2. Read the [compact rule index](https://radsarv.github.io/software-engineering-handbook/v0/rule-index-compact.html) to find rules by ID; open a rule only when it applies. The [rule index](https://radsarv.github.io/software-engineering-handbook/v0/rule-index.html) adds when each rule applies.
+3. Name the task type and use its handbook skill, or its [card](https://radsarv.github.io/software-engineering-handbook/v0/work/).
+4. Respect the `agents` settings: raise concerns before implementing, act only within `agents.autonomy`, get approval for `agents.approvalRequiredFor`, and stop at `agents.checkpoints`. When `agents.models` is set, size the task and each plan step (S, M, L, XL) and use the model and effort mapped to the size ([working with agents](https://radsarv.github.io/software-engineering-handbook/v0/agents/)).
+5. Before saying done, run the checks, walk through the [review checklist](https://radsarv.github.io/software-engineering-handbook/v0/shared/change-workflow.html#review-checklist), and end with the handoff report: done, verified, not done, risks, decisions needed, and usage when `agents.accounting.record` is not `none` (also in the pull request's description when `agents.accounting.pullRequest` is true).
 
 Order of precedence: correctness, security and data safety; the task's explicit scope and instructions; project settings and instructions; this handbook; the surrounding code's conventions.

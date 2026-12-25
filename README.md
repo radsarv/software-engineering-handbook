@@ -18,7 +18,7 @@ The site keeps one folder per major version (`docs/v0/` for 0.x, `docs/v1/` once
 
 ```text
 Follow the Software Engineering Handbook 0.x with the settings in handbook.settings.json:
-https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/
+https://radsarv.github.io/software-engineering-handbook/v0/
 ```
 
 ## Maintaining the handbook

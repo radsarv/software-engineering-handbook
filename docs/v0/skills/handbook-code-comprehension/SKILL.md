@@ -11,7 +11,7 @@ Knowledge task: understand how existing code works.
 
 - **Typical request:** "Explain how a payment moves from checkout to confirmation."
 - **Requirement:** The question to answer and the area in scope.
-- **Read:** [WORK-05](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [GEN-04](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-04--missing-evidence-is-uncertainty-not-permission), [GEN-07](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-07--report-honestly).
+- **Read:** [WORK-05](https://radsarv.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [GEN-04](https://radsarv.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-04--missing-evidence-is-uncertainty-not-permission), [GEN-07](https://radsarv.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-07--report-honestly).
 - **May change:** nothing.
 - **Before starting:** the question to answer and its boundary (which feature, flow or component).
 - **Deliver:** a short map of the area: entry points, main components and their responsibilities, the flow of one typical request, where state is stored and changed, external calls, error handling, and surprises or risks. Every statement points to its evidence (file and line, configuration key, test). Unknowns are listed as such.

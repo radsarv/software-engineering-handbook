@@ -11,7 +11,7 @@ Knowledge task: learn from an incident and decide what will prevent or shorten t
 
 - **Typical request:** "Write the review for yesterday's checkout outage."
 - **Requirement:** the incident record, its timeline and its severity.
-- **Read:** [INC-05](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/operations/incident-management.html#inc-05--review-every-serious-incident-without-blame), [INC-06](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/operations/incident-management.html#inc-06--track-follow-up-actions-to-completion), [WORK-05](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [analysis](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/analysis.html).
+- **Read:** [INC-05](https://radsarv.github.io/software-engineering-handbook/v0/operations/incident-management.html#inc-05--review-every-serious-incident-without-blame), [INC-06](https://radsarv.github.io/software-engineering-handbook/v0/operations/incident-management.html#inc-06--track-follow-up-actions-to-completion), [WORK-05](https://radsarv.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [analysis](https://radsarv.github.io/software-engineering-handbook/v0/work/analysis.html).
 - **May change:** the review document and follow-up tasks only.
 - **Must not change:** code, configuration or data; the review proposes changes, which are done as their own tasks.
 - **Before starting:** the timeline, logs, metrics and alerts of the incident, preserved during the response; the people involved.

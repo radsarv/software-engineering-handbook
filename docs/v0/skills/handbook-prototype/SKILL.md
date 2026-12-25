@@ -7,14 +7,14 @@ description: "Use when the task is a prototype task: test an idea with throwaway
 
 # Prototype
 
-Knowledge task: test an idea with throwaway code. For prototypes of user interfaces, see [UI and UX prototyping](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/frontend/ui-prototyping.html).
+Knowledge task: test an idea with throwaway code. For prototypes of user interfaces, see [UI and UX prototyping](https://radsarv.github.io/software-engineering-handbook/v0/frontend/ui-prototyping.html).
 
 - **Typical request:** "Check whether the payment provider's SDK supports partial refunds."
 - **Requirement:** The single question the prototype answers and a time box.
-- **Read:** [WORK-05](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [WORK-06](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/#work-06--time-box-open-ended-work), [GEN-08](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-08--protect-secrets-and-sensitive-data).
+- **Read:** [WORK-05](https://radsarv.github.io/software-engineering-handbook/v0/work/#work-05--knowledge-tasks-change-nothing-and-show-their-evidence), [WORK-06](https://radsarv.github.io/software-engineering-handbook/v0/work/#work-06--time-box-open-ended-work), [GEN-08](https://radsarv.github.io/software-engineering-handbook/v0/shared/working-principles.html#gen-08--protect-secrets-and-sensitive-data).
 - **May change:** a separate branch or sandbox only. Prototype code is never merged, even if it works.
 - **Before starting:** the single question the prototype answers and a time box.
-- **Deliver:** the answer, what was tried, the limits of the prototype (what it skipped), and, if the idea holds, a [feature](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/feature.html) or [design and planning](https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/work/design-and-planning.html) task to build it properly.
+- **Deliver:** the answer, what was tried, the limits of the prototype (what it skipped), and, if the idea holds, a [feature](https://radsarv.github.io/software-engineering-handbook/v0/work/feature.html) or [design and planning](https://radsarv.github.io/software-engineering-handbook/v0/work/design-and-planning.html) task to build it properly.
 - **Done when:** the question is answered or the time box ends with what is known.
 - **Review focus:** is the answer clear, are shortcuts listed, is the prototype kept out of the main branch?
 

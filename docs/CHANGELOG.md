@@ -4,7 +4,7 @@ Release notes for the handbook. Changes waiting for the next release are listed 
 
 ## Unreleased
 
-Nothing yet.
+- The handbook moved to the `radsarv` organization on GitHub. Its address is now https://radsarv.github.io/software-engineering-handbook/; update links, `$schema` in `handbook.settings.json` and `AGENTS.md` in your projects.
 
 ## 0.33.0 — 2026-12-23
 

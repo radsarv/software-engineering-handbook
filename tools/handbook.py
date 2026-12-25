@@ -326,7 +326,7 @@ def render_cost(rules):
     return "\n".join(out).rstrip() + "\n"
 
 
-SITE = "https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/"
+SITE = "https://radsarv.github.io/software-engineering-handbook/v0/"
 
 
 def absolute_links(text, page_dir):

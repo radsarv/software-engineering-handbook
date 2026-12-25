@@ -9,7 +9,7 @@ Many agent tools load **skills**: folders with a `SKILL.md` file whose front mat
 
 ## Installing
 
-1. Copy the folders under [`docs/v0/skills/`](https://github.com/mostafa-hosseinzadeh/software-engineering-handbook/tree/main/docs/v0/skills) of the handbook repository into the folder your agent tool loads skills from, at the project or user level. Check the tool's documentation for the folder name.
+1. Copy the folders under [`docs/v0/skills/`](https://github.com/radsarv/software-engineering-handbook/tree/main/docs/v0/skills) of the handbook repository into the folder your agent tool loads skills from, at the project or user level. Check the tool's documentation for the folder name.
 2. Copy only the skills for the kinds of work the project does, to keep what the agent loads small.
 3. Record the handbook version you copied, and replace the skills when you update `handbookVersion`.
 

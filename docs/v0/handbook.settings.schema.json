@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://mostafa-hosseinzadeh.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
+  "$id": "https://radsarv.github.io/software-engineering-handbook/v0/handbook.settings.schema.json",
   "title": "Software Engineering Handbook project settings",
   "description": "Tradeoffs a project selects when it adopts the handbook. Omitted settings use their defaults.",
   "type": "object",
